@@ -1,5 +1,5 @@
 # Bugbear's Loadout Tracker for 5e
-_Available to Bugbear Den’s Patreon subscribers at Vanguard tier or higher._
+_Available to [Bugbear's Den Patreon](https://www.patreon.com/cw/thatlonelybugbear) subscribers at Vanguard tier or higher._
 
 BLT5e manages hands, equipment, improvised weapons, thrown items, and loot pickup. Requires Foundry VTT 14.367 or later and D&D5e 6.1.2.
 
