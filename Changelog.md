@@ -1,3 +1,7 @@
+## 14.612.1.1
+
+* Fixed token hover and click highlights while **Bugbear’s Den Tools** is active. Switch back to **Token Controls** to select tokens on the canvas.
+
 ## 14.612.1
 
 Initial release of **Bugbear’s Loadout Tracker for 5e**.
