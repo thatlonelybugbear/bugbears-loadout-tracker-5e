@@ -64,7 +64,6 @@
 			"ThrowBlocked": "A wall blocks the throw. Choose another landing point.",
 			"ThrowActivity": "This thrown weapon needs an Attack activity configured on it.",
 			"ThrowMessage": "The thrown attack could not be verified. The item has not been moved.",
-			"ThrowDamage": "Roll thrown damage",
 			"SelectCombat": "Pass a Combat document or its UUID. Use blt5e.getCombatAmmunition() to list tracked combats."
 		},
 		"Improvised": {
