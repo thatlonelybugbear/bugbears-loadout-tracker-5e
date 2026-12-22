@@ -3,6 +3,7 @@
 * Weapons and shields stored in containers are excluded from the hand picker. Move them to the main inventory before assigning, dropping, or throwing them.
 * Picking up a dropped item puts it in the main inventory if its original stack is stored in a container.
 * Removed the duplicate **Roll thrown damage** button. Use the standard D&D5e **Damage** action on the chat card.
+* Added the Boolean actor flag `flags.blt5e.hasFreeHands` for rules that check whether an actor has a free hand. A weapon with the Two-Handed property occupies two tracked hands.
 * Loot-pile compatibility
     * Hide NPC Names leaves loot-pile names visible without adding **(Hidden)**.
     * BG3 HUD skips hotbar updates for temporary loot piles, preventing a save error when the last item is picked up.

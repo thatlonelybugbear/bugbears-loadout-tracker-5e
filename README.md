@@ -53,10 +53,13 @@ If you already removed the encounter, pass its Combat UUID to the macro, for exa
 | --- | --- | --- |
 | `equippedWeapons` | Number | Equipped weapon copies with positive quantity, excluding shields, natural weapons, and unarmed strikes. A two-handed weapon counts as 1. Two daggers assigned from a stack with two copies count as 2. |
 | `equippedFocus` | Boolean | An equipped item with the Focus property and positive quantity |
+| `hasFreeHands` | Boolean | At least one tracked hand is free. An assigned weapon with the Two-Handed property occupies two hands. |
 | `isDueling` | Boolean | Exactly one equipped weapon, selected as a one-handed melee weapon |
 | `isDualWielding` | Boolean | Two or more selected, equipped one-handed melee weapon copies |
 
 D&D5e provides armor and shield as an Item or `null` at `system.attributes.ac.equippedArmor` and `system.attributes.ac.equippedShield`.
+
+In AC5e, you can use `flags.blt5e.hasFreeHands` and `flags.blt5e.equippedFocus` as inputs to your own spell-component rules.
 
 For native damage Change conditions, use `roll.blt5e.equippedWeapons` (Number) or `roll.blt5e.isDueling` (Boolean). These use the equipment at the time of the associated attack, even if a weapon has since been thrown. Standalone damage uses current equipment. For actor effects such as AC bonuses, use the live actor flags.
 
