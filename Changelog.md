@@ -1,12 +1,19 @@
 ## 14.612.2
 
-* Right-click the combat button on a token’s HUD to open or close its Loadout Tracker. If a tracker is minimized, right-click to restore it and right-click again to minimize it.
-* The Token HUD’s **Exit Combat** prompt also lets you open or close the tracker. Hold **Shift** while clicking to skip the prompt. GMs can turn confirmation off in world settings.
-* The open Loadout Tracker follows the token you select. It updates in place and keeps its position on screen.
-* Players can choose to open the tracker when combat starts or when their turn begins. GMs can set defaults, and players can use their own choices or include other creatures they own.
-* Enable **Minimize Tracker to Player List** to put a restore tab above the connected-player list when you double-click the tracker’s title bar.
-* Dropped weapons and shields keep their small loot-pile size when you reload the world.
-* Assign shields to **Offhand** or an extra hand. If you previously assigned a shield to **Main**, the tracker moves it to another hand when there’s room.
+
+* **Minimize Tracker to Player List** adds a restore tab above the connected-player list when you minimize a tracker. Tabs stack when you minimize multiple trackers.
+    * Double-click the tracker’s title bar to minimize it. Click its restore tab to bring it back.
+* The Loadout Tracker has a shortcut in the Token HUD.
+    * Right-click the **combat button** to open or close the tracker. If it’s minimized, right-click to restore it, then right-click again to minimize it.
+    * With the tracker open, select another token to update the window in place.
+* **Confirm Token HUD Combat Removal** is on by default to help prevent accidental removals when using the combat button. GMs can turn it off in world settings.
+    * Left-click the combat button for a token already in combat to open a confirmation prompt. Choose **Exit Combat** or use the other button to open or close the Loadout Tracker.
+    * Hold **Shift** while left-clicking to skip confirmation and remove the token from combat.
+* Players can now choose to open the tracker automatically when combat starts or when their turn begins.
+    * GMs set the world defaults. Players can override them and choose whether to include other creatures they own.
+* Shields go in **Offhand** or an extra hand.
+    * If a shield was assigned to **Main**, the tracker moves it to another hand when there’s room.
+* Dropped weapons and shields keep their small loot-pile size after a world reload.
 
 ## 14.612.1.2
 
