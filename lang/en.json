@@ -1,5 +1,32 @@
 {
 	"BLT5E": {
+		"CombatRemoval": {
+			"Name": "Confirm Token HUD Combat Removal",
+			"Hint": "Ask before removing tokens from combat with the Token HUD. Hold Shift while clicking to skip the confirmation.",
+			"OpenTracker": "Open Loadout Tracker",
+			"CloseTracker": "Close Tracker",
+			"Single": "Remove {name} from combat?",
+			"Multiple": "Remove {count} selected tokens from combat?"
+		},
+		"TrackerSettings": {
+			"WorldCombatStart": "Open Loadout Tracker on Combat Start",
+			"WorldCombatStartHint": "Open the tracker for players whose character is in the encounter when combat begins. Players can override this default.",
+			"WorldTurnStart": "Open Loadout Tracker on Turn Start",
+			"WorldTurnStartHint": "Open the tracker for players when their character’s turn begins. Players can override this default.",
+			"CombatStart": "Open Loadout Tracker on Combat Start",
+			"CombatStartHint": "Open the tracker when an encounter involving your character begins.",
+			"TurnStart": "Open Loadout Tracker on Your Turn",
+			"TurnStartHint": "Open the tracker when your character’s turn begins.",
+			"Inherit": "Use world default",
+			"On": "On",
+			"Off": "Off",
+			"Combatants": "Which Combatants Open the Tracker",
+			"CombatantsHint": "Choose whether automatic opening covers just your assigned character or also companions, summons, and other creatures you own.",
+			"Assigned": "Assigned character only",
+			"Owned": "Any owned combatant",
+			"Minimize": "Minimize Tracker to Player List",
+			"MinimizeHint": "Double-click the tracker’s title bar to put a restore tab above the connected-player list. Click the tab to restore the tracker."
+		},
 		"Loadout": {
 			"Title": "Loadout",
 			"Main": "Main",
@@ -31,6 +58,7 @@
 			"HandsOverride": "Override Hands",
 			"Overrides": "Override",
 			"Restrictions": "Restrictions",
+			"ShieldHand": "Assign shields to Offhand or an extra hand.",
 			"OffhandLight": "Weapons in any hand after Main hand must be Light unless Dual Wielder or Enhanced Dual Wielding permits a one-handed melee weapon.",
 			"Drop": "Drop one copy; Shift+Click to throw",
 			"DropSaveFirst": "Apply pending loadout changes before dropping an item",
